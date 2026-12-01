@@ -3,7 +3,7 @@
 
 from pathlib import Path
 
-ROAST = "Go ditched public and private keywords to stay clean, then built its entire access control around the Shift key."
+ROAST = "Go ditched public and private keywords, then outsourced access control to the Shift key."
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
